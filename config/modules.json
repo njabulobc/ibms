@@ -1,0 +1,30 @@
+{
+  "api_boundary": {
+    "external": "REST (OpenAPI-first)",
+    "federated_query": "GraphQL read model",
+    "internal": "Synchronous service contracts + asynchronous domain events"
+  },
+  "dto_naming_convention": {
+    "request": "<Domain><Action>RequestDto",
+    "response": "<Domain><Action>ResponseDto",
+    "resource": "<Domain>Dto",
+    "event": "<Domain><Action>EventDto"
+  },
+  "modules": [
+    {"name": "client-management", "category": "domain", "api_boundary": "REST", "dto_prefix": "Client"},
+    {"name": "exposure-management", "category": "domain", "api_boundary": "REST", "dto_prefix": "Exposure"},
+    {"name": "insurer-offerings", "category": "domain", "api_boundary": "REST", "dto_prefix": "InsurerOffering"},
+    {"name": "quotation-management", "category": "domain", "api_boundary": "REST", "dto_prefix": "Quotation"},
+    {"name": "policy-administration", "category": "domain", "api_boundary": "REST", "dto_prefix": "Policy"},
+    {"name": "premium-billing-and-allocation", "category": "domain", "api_boundary": "REST", "dto_prefix": "PremiumBilling"},
+    {"name": "insurer-communication", "category": "domain", "api_boundary": "REST", "dto_prefix": "InsurerCommunication"},
+    {"name": "endorsements-and-renewals", "category": "domain", "api_boundary": "REST", "dto_prefix": "PolicyChange"},
+    {"name": "claims-management", "category": "domain", "api_boundary": "REST", "dto_prefix": "Claim"},
+    {"name": "accounting-controls", "category": "domain", "api_boundary": "REST", "dto_prefix": "AccountingControl"},
+    {"name": "reporting-and-analytics", "category": "domain", "api_boundary": "GraphQL", "dto_prefix": "Reporting"},
+    {"name": "authentication-authorization-rbac", "category": "shared", "api_boundary": "Internal", "dto_prefix": "Auth"},
+    {"name": "audit-logging", "category": "shared", "api_boundary": "Internal", "dto_prefix": "Audit"},
+    {"name": "workflow-state-machine", "category": "shared", "api_boundary": "Internal", "dto_prefix": "Workflow"},
+    {"name": "document-attachment-storage-metadata", "category": "shared", "api_boundary": "Internal", "dto_prefix": "Document"}
+  ]
+}
