@@ -285,3 +285,11 @@ To meet the requirements fully (especially audit and legal evidence), the follow
 18.	Insurer dispatches are logged with proof and retrievable per policy/claim.
 19.	Day-end accounting controls enforce segregation of duties and supervisor approvals, with optional posting support.
 20.	Reports reflect consistent portfolio state and financial allocation logic across the system.
+
+7. Baseline Implementation Scaffold
+This repository now includes a baseline modular structure aligned to section 1.2 and 3.x domains.
+- Domain modules are available under `modules/` and mirror each functional domain.
+- Shared cross-cutting modules are also under `modules/`.
+- API and DTO conventions are documented in `docs/api-boundary-and-dto.md`.
+- Migration scaffolding is available in `migrations/` with baseline schema initialization.
+- A minimal healthcheck and module registry wiring are available in `src/ibms/http_server.py` and `src/ibms/bootstrap.py`.
